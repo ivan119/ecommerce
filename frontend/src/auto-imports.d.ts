@@ -7,10 +7,14 @@
 export {}
 declare global {
   const Activity: typeof import('react').Activity
+  const EcommerceApp: typeof import('./components/EcommerceApp').default
   const Fragment: typeof import('react').Fragment
+  const Header: typeof import('./components/Header/Header').Header
   const Input: typeof import('./components/Chatbot/Input').default
   const Message: typeof import('./components/Chatbot/Message').default
   const Messages: typeof import('./components/Chatbot/Messages').default
+  const Product: typeof import('./components/Product/Product').default
+  const Products: typeof import('./components/Product/Products').default
   const Suspense: typeof import('react').Suspense
   const cache: typeof import('react').cache
   const cacheSignal: typeof import('react').cacheSignal
