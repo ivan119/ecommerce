@@ -1,0 +1,42 @@
+{
+  "name": "ecommerce-backend",
+  "version": "1.0.0",
+  "main": "dist/server.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "dev": "tsx watch server.ts",
+    "zip": "tsx zipFiles.ts",
+    "postinstall": "patch-package"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.2.1",
+    "mysql2": "^3.16.0",
+    "patch-package": "8.0.1",
+    "pg": "^8.17.0",
+    "sequelize": "^6.37.7",
+    "sql.js": "1.13.0",
+    "sql.js-as-sqlite3": "0.2.1"
+  },
+  "devDependencies": {
+    "@types/archiver": "^7.0.0",
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.10.5",
+    "archiver": "^7.0.1",
+    "eslint": "^9.39.2",
+    "nodemon": "^3.1.11",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  },
+  "volta": {
+    "node": "24.13.0"
+  }
+}
